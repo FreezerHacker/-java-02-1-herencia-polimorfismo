@@ -11,7 +11,7 @@ public class Phone {
         this.model = model;
     }
 
-    public void call(String tlfnumb) {
-        System.out.println("Trucant al número: " +tlfnumb);
+    public void Call(String tlfnumb) {
+        System.out.println("Calling to number: " +tlfnumb);
     }
 }
